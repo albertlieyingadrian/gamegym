@@ -78,7 +78,7 @@ class BestResponse(Strategy):
             mx = values.max()
             is_best = values >= (mx - mx * 0e-6)
             br_result = {}
-            bdist = is_best.astype(np.float)
+            bdist = is_best.astype(np.float64)
             br_result[iset] = bdist / sum(bdist)
             for br, is_b in zip(br_list, is_best):
                 if is_b:
